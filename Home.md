@@ -17,5 +17,4 @@ In this first laboratory meeting we were asked to modify the Readme file of the 
 ***
 ## Assignments for next week
 Each member will do a little research on his/her own about the technologies mentioned in the [ overview of the project](https://arquisoft.github.io/course2021/labAssignmentDescription.html): javascript, React framework, Solid, Docker...
-
-So we can starrt to paint a picture of how the project should be designed
+ So we can starrt to paint a picture of how the project should be designed.
