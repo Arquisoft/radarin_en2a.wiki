@@ -14,7 +14,7 @@ In this laboratory meeting we reviewed the work done by each member of the group
 
 *** 
 ## Assignments 
-Points 7 and 8 were assigned to Marina.
-Points 9, 10 and 11 were assigned to Alonso.
-Point 6 was assigned to Alejandro.
-Point 5 was assigned to Jorge.
+Points 7 and 8 were assigned to Marina. 
+Points 9, 10 and 11 were assigned to Alonso. 
+Point 6 was assigned to Alejandro. 
+Point 5 was assigned to Jorge. 
