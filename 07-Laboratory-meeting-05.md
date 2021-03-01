@@ -15,3 +15,4 @@ This laboratory session we reviewed package managers, like Maven and NPM. We did
 
 ***
 ## Assignments
+We didn't have much time to discuss the work for this week. The basic idea is to start creating the login page, further details will be discussed in an extra meeting this week.
