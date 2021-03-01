@@ -2,7 +2,7 @@
 ### Author: Alejandro Aguirre López - UO269911
 
 ***
-## Atendees 
+## Attendees 
 * Alejandro Aguirre López
 * Jorge Arias Tosar
 * Alonso Gago Suárez
