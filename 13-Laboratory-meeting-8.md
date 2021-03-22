@@ -13,4 +13,4 @@ This laboratory session we discussed about all the things left to do in the appl
 
 ***
 ## Assignments
-We didn't assign any specific tasks to each member, we talk about the views that are still not done of the application and we agreed to have some extra meetings during the following two weeks to put everything in common.
+We didn't assign any specific tasks to each member, we talked about the views that are still not done of the application and we agreed to have some extra meetings during the following two weeks to put everything in common.
