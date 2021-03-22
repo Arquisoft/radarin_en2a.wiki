@@ -8,7 +8,7 @@
 
 ***
 ## Summary of the session
-This laboratory session we showcased the initial prototype of the application, in which we can send the location the mobile app through the REST API to the server, store them in a MongoDB database, retrieve them from the server in the web app and display them in a map.
+This laboratory session we showcased the initial prototype of the application, in which we can send the locations from the mobile app to the server through the REST API, store them in a MongoDB database, and finally, in the web app, retrieve them from the server and display them in a map.
 
 ***
 ## Assignments
