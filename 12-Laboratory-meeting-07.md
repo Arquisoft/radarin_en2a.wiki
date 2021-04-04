@@ -1,5 +1,5 @@
 # Laboratory meeting 07 - 15/03/2021
-### Author: Alonso Gago Suárez - UO269424
+### Author: Alejandro Aguirre López - UO269911
 ***
 ## Attendees 
 * Alejandro Aguirre López
