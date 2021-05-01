@@ -13,5 +13,5 @@
 ## Summary of the session
 We tested the application and put in common what is left to do.
 *** 
-##Assigments 
+## Assigments 
 Final details of the application, presentation, tests and documentation update
